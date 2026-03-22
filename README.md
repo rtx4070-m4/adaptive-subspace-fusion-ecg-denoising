@@ -211,7 +211,7 @@ MIT License
 ## 👨‍💻 Author
 
 **Tanuj Chaudhary**
-ML Engineer | Research Enthusiast
+
 
 ---
 
