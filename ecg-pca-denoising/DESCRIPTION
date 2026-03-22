@@ -1,0 +1,6 @@
+
+Package: ecgPcaDenoising
+Type: Project
+Title: ECG PCA Denoising
+Version: 1.0
+Imports: ggplot2, shiny, plumber

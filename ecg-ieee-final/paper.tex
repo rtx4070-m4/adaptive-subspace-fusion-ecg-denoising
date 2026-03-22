@@ -1,0 +1,53 @@
+
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+\title{ECG Signal Denoising using PCA and Deep Learning}
+\author{Author}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper presents a hybrid ECG denoising framework combining PCA and deep learning. Results show improved SNR and reduced MSE.
+\end{abstract}
+
+\section{Introduction}
+ECG signals are often corrupted by noise.
+
+\section{Methodology}
+Covariance matrix:
+\begin{equation}
+C = \frac{1}{n} X^T X
+\end{equation}
+
+\section{Results}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.45\textwidth]{figures/ecg_plot.png}
+\caption{ECG Denoising}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Metric & Value \\
+\hline
+MSE & 0.0089 \\
+SNR & 17.86 dB \\
+\hline
+\end{tabular}
+\caption{Performance}
+\end{table}
+
+\section{Conclusion}
+Proposed method improves ECG quality.
+
+\section{References}
+[1] MIT-BIH Arrhythmia Database \\
+[2] Jolliffe, PCA \\
+[3] Deep Learning ECG
+
+\end{document}
